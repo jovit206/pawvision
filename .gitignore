@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.kaggle/
+dataset/**
+!dataset/**/.gitkeep
+models/*.keras
+outputs/*.png
+outputs/*.json
+outputs/*.txt
+outputs/dataset_manifest.csv
+!outputs/.gitkeep
